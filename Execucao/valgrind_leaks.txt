@@ -1,0 +1,3 @@
+valgrind --leak-check=full --show-leak-kinds=all ./file_test
+
+[MUDA "./file_test" NO FINAL PARA O PATH/NOME DO EXECUTÁVEL]

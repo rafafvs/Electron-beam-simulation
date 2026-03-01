@@ -1,0 +1,35 @@
+#!/bin/sh
+# ......
+
+runprog()
+{
+	DIR=$1
+	PAR=$2
+	echo "--------------------"
+	echo Running on $DIR
+	echo "--------------------"
+	rm -rf $DIR
+	mkdir $DIR
+	cd $DIR
+	../bin/main 60 $PAR 
+	cd ..
+}
+
+# format: runprog [dir] [lenght]
+# for which    [dir] - directory created to store all files generated in that
+#                      execution (if it already exists IT WILL BE DELETED)
+#           [length] - length of the system to set in that simulation
+#
+# Time of the simulation is set to 60 units. Repeat this format in a new line to
+# run it automatically after the previous execution.
+
+#EXAMPLE [OPEN TO MODIFICATION]
+runprog L50 50 #running the originally asked conditions
+runprog L100 100
+runprog L200 200
+runprog L500 500
+runprog L1000 1000
+runprog L30 30
+runprog L29,5 29.5
+runprog L25 25
+runprog L20 20
